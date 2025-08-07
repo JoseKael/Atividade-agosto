@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Contato</title>
+    
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 20px;
+}
+nav {
+    background-color: #333;
+    padding: 10px;
+}
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+h1 {
+    color: #2c3e50;
+}
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+}
+input, textarea, select {
+    width: 100%;
+    margin-bottom: 10px;
+}
+</style>
+
+</head>
+<body>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="contato.html">Contato</a>
+        <a href="recursos.html">Recursos</a>
+    </nav>
+    <h1>Fale Conosco</h1>
+    <form>
+        <label>Nome:<br><input type="text" name="nome"></label><br>
+        <label>Email:<br><input type="email" name="email"></label><br>
+        <label>Telefone:<br><input type="tel" name="telefone"></label><br>
+        <label>Assunto:<br><input type="text" name="assunto"></label><br>
+        <label>Mensagem:<br><textarea name="mensagem"></textarea></label><br>
+        <label>Você é uma pessoa surda?<br>
+            <select name="surdo">
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+            </select>
+        </label><br>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
